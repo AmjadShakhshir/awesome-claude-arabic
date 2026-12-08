@@ -68,6 +68,7 @@ Prompts, guides, tools, and real workflows for getting actual results with AI
 - [Arabic Ads Copywriting](./skills/arabic-ads-copywriting.md)
 - [TikTok Viral Scripts](./skills/tiktok-viral-scripts.md)
 - [Image Prompt Generator](./skills/image-prompt-generator.md)
+- [HumanPen](https://github.com/humanpen/humanpen-skill) — Freemium Agent Skill + site that rewrites whole DOCX/PPTX in the original language across 35 languages including Arabic (native rewrite, not MT). Site: https://humanpen.net/?utm_source=github_awesome&utm_medium=skill&utm_campaign=awesome-claude-arabic / *مهارة ويب مجانية جزئياً لإعادة صياغة مستندات DOCX وPPTX بلغة المستند الأصلية بما فيها العربية (35 لغة؛ إعادة كتابة أصلية وليست ترجمة آلية)*
 
 ---
 
